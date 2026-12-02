@@ -2,6 +2,7 @@
 import hashlib
 import unittest
 
+
 def digest(data):
     if not isinstance(data, bytes):
         raise TypeError("bytes required")
