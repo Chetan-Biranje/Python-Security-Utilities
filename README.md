@@ -32,3 +32,11 @@ Retrospective research summary prepared with AI assistance. The original impleme
 - [CI workflow](.github/workflows/lab-tests.yml)
 
 Run locally: `python -m unittest discover -s labs -p "test_*.py" -v`. This is a new AI-assisted educational example, not recovered historical code. Test outcomes remain unverified.
+
+## CSV educational example
+
+- [Utility](examples/csv_duplicate_remover.py)
+- [Tests](tests/test_csv_duplicate_remover.py)
+- [Usage and limitations](docs/csv-tool-guide.md)
+
+Uses the Python standard library; do not use untrusted CSV output in spreadsheets without formula-safety controls.
