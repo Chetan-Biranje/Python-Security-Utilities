@@ -40,3 +40,7 @@ Run locally: `python -m unittest discover -s labs -p "test_*.py" -v`. This is a 
 - [Usage and limitations](docs/csv-tool-guide.md)
 
 Uses the Python standard library; do not use untrusted CSV output in spreadsheets without formula-safety controls.
+
+## First contribution
+
+Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/Python-Security-Utilities/issues/3). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
